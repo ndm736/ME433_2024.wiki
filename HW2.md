@@ -1,0 +1,1 @@
+Use the [Pico SDK](https://vanhunteradams.com/Pico/Setup/UsingPicoSDK.html) to blink the built in LED at 5Hz.
