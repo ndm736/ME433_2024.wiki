@@ -10,7 +10,7 @@ pico_enable_stdio_uart(<PROJ_NAME> 0)
 where <PROJ_NAME> is the name of the project you made in CMakeLists.txt.
 
 In the .c file, wait for the USB to enumerate, then you can printf() and scanf(). Note that scanf() is a blocking function.
-
+```c
 int main() {
     stdio_init_all();
     while (!stdio_usb_connected()) {
@@ -25,24 +25,28 @@ int main() {
         sleep_ms(50);
     }
 }
-
+```
 ## General IO pin usage
 
 Initialize a pin to be used as general purpose IO with 
-
+```c
 gpio_init(PIN_NUM)
-
+```
 Set the direction of the pin with
-
+```c
 gpio_set_dir(PIN NUM, GPIO_OUT or GPIO_IN)
-
+```
 Read the value of an input pin with
-
+```c
 gpio_get(PIN_NUM)
-
+```
 or set the value of an output pin with
-
+```c
 gpio_put(PIN_NUM, 0 or 1)
+```
 
+## Reading an analog voltage
+
+aha
 
 
