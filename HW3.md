@@ -1,1 +1,48 @@
-HW3
+CDC, IO, and ADC
+
+## CDC Communication 
+
+The RP2040 can enumerate as a CDC USB device and appear as a com style port available to screen or putty. printf() functions are mapped to send character arrays to the computer, up to 64 bytes every millisecond. You do not need to enter a baud rate when opening the port. To map the printf() function, in CMakeLists.txt, add:
+
+pico_enable_stdio_usb(<PROJ_NAME> 1)
+pico_enable_stdio_uart(<PROJ_NAME> 0)
+
+where <PROJ_NAME> is the name of the project you made in CMakeLists.txt.
+
+In the .c file, wait for the USB to enumerate, then you can printf() and scanf(). Note that scanf() is a blocking function.
+
+int main() {
+    stdio_init_all();
+    while (!stdio_usb_connected()) {
+        sleep_ms(100);
+    }
+    printf("Start!\n");
+ 
+    while (1) {
+        char message[100];
+        scanf("%s", message);
+        printf("message: %s\r\n",message);
+        sleep_ms(50);
+    }
+}
+
+## General IO pin usage
+
+Initialize a pin to be used as general purpose IO with 
+
+gpio_init(PIN_NUM)
+
+Set the direction of the pin with
+
+gpio_set_dir(PIN NUM, GPIO_OUT or GPIO_IN)
+
+Read the value of an input pin with
+
+gpio_get(PIN_NUM)
+
+or set the value of an output pin with
+
+gpio_put(PIN_NUM, 0 or 1)
+
+
+
