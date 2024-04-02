@@ -14,11 +14,11 @@ _(Subject to change)_
     - **Due:**
         * [HW2 - Blink](https://github.com/ndm736/ME433_2024/wiki/HW2)
     - **Assignment:**
-        * [HW3 - ADC, CDC, PWM](https://github.com/ndm736/ME433_2024/wiki/HW3)
+        * [HW3 - CDC, IO, ADC](https://github.com/ndm736/ME433_2024/wiki/HW3)
 
 3. **Thursday 4/4/2024** 
     - **Due:**
-        * [HW3 - ADC, CDC, PWM](https://github.com/ndm736/ME433_2024/wiki/HW3)
+        * [HW3 - CDC, IO, ADC](https://github.com/ndm736/ME433_2024/wiki/HW3)
     - **Assignment:**
         * [HW4](https://github.com/ndm736/ME433_2024/wiki/HW4)
 
