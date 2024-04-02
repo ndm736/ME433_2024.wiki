@@ -8,17 +8,17 @@ _(Subject to change)_
         * Join the ME433.Kitchen repo and [HW1 - enter your recipe](https://github.com/ndm736/ME433_2024/wiki/HW1)
     - **Assignment:**
         * Check your [installations](https://github.com/ndm736/ME433_2024/wiki/Installations)
-        * Build [HW2](https://github.com/ndm736/ME433_2024/wiki/HW2)
+        * Build [HW2 - Blink](https://github.com/ndm736/ME433_2024/wiki/HW2)
 
 2. **Tuesday 4/2/2024** 
     - **Due:**
-        * [HW2](https://github.com/ndm736/ME433_2024/wiki/HW2)
+        * [HW2 - Blink](https://github.com/ndm736/ME433_2024/wiki/HW2)
     - **Assignment:**
-        * [HW3](https://github.com/ndm736/ME433_2024/wiki/HW3)
+        * [HW3 - ADC, CDC, PWM](https://github.com/ndm736/ME433_2024/wiki/HW3)
 
 3. **Thursday 4/4/2024** 
     - **Due:**
-        * [HW3](https://github.com/ndm736/ME433_2024/wiki/HW3)
+        * [HW3 - ADC, CDC, PWM](https://github.com/ndm736/ME433_2024/wiki/HW3)
     - **Assignment:**
         * [HW4](https://github.com/ndm736/ME433_2024/wiki/HW4)
 
