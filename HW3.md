@@ -36,7 +36,7 @@ gpio_init(PIN_NUM)
 ```
 Set the direction of the pin with
 ```c
-gpio_set_dir(PIN NUM, GPIO_OUT or GPIO_IN)
+gpio_set_dir(PIN_NUM, GPIO_OUT or GPIO_IN)
 ```
 Read the value of an input pin with
 ```c
