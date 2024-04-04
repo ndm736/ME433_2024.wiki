@@ -20,11 +20,11 @@ _(Subject to change)_
     - **Due:**
         * [HW3 - CDC, IO, ADC](https://github.com/ndm736/ME433_2024/wiki/HW3)
     - **Assignment:**
-        * [HW4](https://github.com/ndm736/ME433_2024/wiki/HW4)
+        * [HW4 - SPI MCP4912](https://github.com/ndm736/ME433_2024/wiki/HW4)
 
 4. **Tuesday 4/9/2024**
     - **Due:**
-        * [HW4](https://github.com/ndm736/ME433_2024/wiki/HW4)
+        * [HW4 - SPI MCP4912](https://github.com/ndm736/ME433_2024/wiki/HW4)
     - **Assignment:**
         * Keep working on PCB design in KiCad
 
