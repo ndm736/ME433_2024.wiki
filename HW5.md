@@ -1,6 +1,6 @@
 
 [Intro to I2C video from 2020](https://youtu.be/t_cRklb0nw4)  
-_In 2020 we used the MCP23017, a large chip that adds 16 more general purpose IO pins to the PIC. This year we'll use the MCP23008, which is very similar but adds only 8 pins._  
+_In 2020 we used the MCP23017, a large chip that adds 16 more general purpose IO pins to the microcontroller. This year we'll use the MCP23008, which is very similar but adds only 8 pins._  
 [IO expander video from 2020](https://youtu.be/aSqQmRLFnd0)  
 
 The [MCP23008](https://www.microchip.com/en-us/product/MCP23008) is a DIP chip that gives you 8 more general purpose IO pins. It is controlled by I2C, which uses two pins, so the overall circuit will net gain 6 controllable pins. This is useful for a chip like the Pico which doesn't have many pins to begin with.  
