@@ -26,4 +26,6 @@ Every letter is 5x8 pixels, and the screen is 128x32, so you can fit 25x4 letter
 
 Finally, **write a program that prints the value of ADC0 in volts.** Print at the bottom of the screen the frames per second (fps) that the display achieves.  
 
+The number of microseconds since the Pico has turned on can be accessed with unsigned int t = to_us_since_boot(get_absolute_time());  
+
 Submit a link to the HW6 folder in your repo in Canvas and make a demonstration video of the display and upload that to Canvas.  
