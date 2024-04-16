@@ -12,15 +12,14 @@ UART stands for universal asynchronous receive and transmit, also called serial 
 
 The baud rate is agreed upon by the programmers beforehand (it can be autodetected but not typically used). The danger of assuming a baud is that a chip may have an inaccurate clock, even 0.1% off will eventually get out of synch with the other chip, so bauds are generally slow compared to SPI and I2C.  
 
-Extra pins can be enabled in UART so that the chips can tell each other than their buffers are full and to stop sending data to prevent overwriting the buffers. These pins are referred to as Hardware Flow Control pins, and can help when transferring lots of data, but typically are skipped because for the same amount of pins you could use SPI and achieve much higher data throughput. But in general UART is much easier to program than SPI so when the data transfer does not need to 
+Extra pins can be enabled in UART so that the chips can tell each other than their buffers are full and to stop sending data to prevent overwriting the buffers. These pins are referred to as Hardware Flow Control pins, and can help when transferring lots of data, but typically are skipped because for the same amount of pins you could use SPI and achieve much higher data throughput. But in general UART is much easier to program than SPI so when the data transfer does not need to be incredibly fast UART is more popular.  
 
-8 bit unsigned chars are sent over the UART pins using ASCII representation. A start bit and stop bit bookend the message. Each bit can contain an error checking method called a parity bit, but this is typically diabled.      
+8 bit unsigned chars are sent over the UART pins using ASCII representation. A start bit and stop bit bookend the message. Each bit can contain an error checking method called a parity bit, but this is typically disabled.      
 
 Use the stdio library to generate character arrays using sprintf() or decode arrays using sscanf().  
 
-For this assignment, look at the uart_advanced eample in the uart section of the pico_example code. This code uses 
+For this assignment, look at the uart_advanced example in the uart section of the pico_example code. This code creates an interrupt every time a character is received, and echos it back.  
 
-
-
+Edit the code so that data received from the computer (from screen or putty) is displayed on the OLED display. To do this, create a global character array to save the characters as they come into the Pico. When the \r or \n character is received, put all the stored characters to the display.   
 
 Save your code in a folder called HW7 in your repo, and make a short demonstration video, and submit both on Canvas.
