@@ -20,22 +20,119 @@ Ok, enough about the specifications. How do you get the RPi Zero W to do somethi
 6. Install pip
 7. Run python
 8. Add an LED and button
+9. Add python file 
+10. Shutdown when you are done
+
+Once again, the Raspberry Pi documentation is not great, but mostly because they offer too many products and the tutorials aren't kept up to date. In fact, [some argue](https://www.xda-developers.com/is-raspberry-pi-losing-its-spirit/) Raspberry Pi could use a refocus on their mission of education, rather than building [faster](https://www.raspberrypi.com/products/raspberry-pi-5/), more powerful and more expensive SBCs.  
+
+Some other notes before getting started:  
+
+* The RPi Zero W has a miniHDMI port, but in general isn't good at pushing pixels, se will not have it do any graphics. Instead, we will be installing a "headless" version of the OS, and all interfacing will be through UART or wireless SSH.  
+
+* The board does not have a power button or a shutdown button. Plug it in and it will boot, unplug it without calling the shutdown function and you may corrupt the microSD card (yikes).  
+
+* This is the first time I'm doing this! I don't know how fragile the boards are, so try not to short / apply high voltages / bend the ports too much.  
 
 ### 1 - Install an OS on the microSD card
 
+Download and install the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to put the OS onto the SD card using your computer.  
+
 ### 2 - Boot the OS (twice)
+
+There is only one LED on the RPi Zero W. It is controlled by the CPU, and in general blinks when the CPU is busy. The first time you power up the board, the OS will take a while to run some first-time-only functions, taking about 3 minutes to settle down. Plug your microSD card into the board, then plug in the microUSB cable into the PWR IN port to power the board. After the LED settles down, unplug the board and plug it back in, and after about 30 seconds it should be ready to talk to.  
 
 ### 3 - Connect to the internet
 
+The board should automatically connect to your SSID with the password you supplied. If you have access to your router, you can see what computers are attached, and see the raspberry device. If your computer is on the same network, you should be able to ping the device, using 
+
+ping raspberrypi.local  
+
 ### 4 - Connect over the internet with SSH
+
+If the ping works, you can log into the board using 
+
+ssh <username>@raspberrypi.local  
+
+and entering your password. If that works, congratulations! You've got control of a remote SBC. What can you do? Try:  
+
+* whoami. The reply should be your user name.
+* pwd. Where are you?  
+* ls. What is in the folder?  
 
 ### 5 - Update
 
+Get the most recent OS updates, just the first time you run, using
+
+sudo apt-get update  
+sudo apt-get upgrade  
+
+These can take a few minutes, remember this is probably the slowest computer you've ever used.
+
 ### 6 - Install pip
+
+We will be using python on the RPi Zero W, and probably some external libraries. For some reason, pip, the program used to add more libraries from the internet, is not installed. So install pip using  
+
+sudo apt install python3-pip  
+
+Double check that it is installed with  
+
+pip --version
+
+(why does this take so long?)  
+
+At some pint we will want to talk over the UART, using the pyserial library. Add it with  
+
+sudo pip install pyserial  
 
 ### 7 - Run python
 
+Open python by typing  
+
+python  
+
+Test python by importing time, looping for i from 0 to 9 printing i with a one second delay per loop.  
+
+Exit python with  
+
+exit()
+
 ### 8 - Add an LED and button
+
+The OS comes with a python library for controlling the pins called [gpiozero](https://gpiozero.readthedocs.io/en/latest/).  
+
+[Pin numbers](https://gpiozero.readthedocs.io/en/latest/recipes.html) work like the Pico, pin GP17 is controlled with the value 17, not the physical pin number 11.  
+
+The button variable type includes an internal pullup resistor, so button circuits only need to be connected to ground.  
+
+Solder wires into pins 38, 39, and 40, to get access to GPIO20, GND, and GPIO21.  
+
+In your breadboard, add an LED from GPIO20 to a 330 resistor to GND. Add a button from GPIO21 to GND.  
+
+### 9 - Add python file
+
+You can make a python file using the program nano by typing  
+
+nano  
+
+You can exit with  
+
+<control> x  
+
+You can save with  
+
+<control> o  
+
+You can open a file with  
+
+nano <filename.py>  
+
+You can run your file with  
+
+python <filename.py>  
+
+No mouse, nothing fancy! Maybe we can get access with VS Code later.  
+
+### 10 - Shutdown when you are done
 
 For this assignment, get your RPi Zero W to read a button and if it is pushed, turn on an LED, otherwise turn off the LED. Nothing to do in git for this one, make a short video demo and upload to Canvas for HW8.
 
