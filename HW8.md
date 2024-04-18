@@ -69,17 +69,21 @@ There is only one LED on the RPi Zero W. It is controlled by the CPU, and in gen
 
 The board should automatically connect to your SSID with the password you supplied. If you have access to your router, you can see what computers are attached, and see the raspberry device. If your computer is on the same network, you should be able to ping the device, using 
 
-ping raspberrypi.local  
+ping hostname.local  
+
+where hostname is the name you entered in the Raspberry Pi Imager program.  
 
 ### 4 - Connect over the internet with SSH
 
 If the ping works, you can log into the board using 
 
-ssh <username>@raspberrypi.local  
+ssh username@hostname.local  
 
-and entering your password. If that works, congratulations! You've got control of a remote SBC. What can you do? Try:  
+using the username and hostname you set.  
 
-* whoami - The reply should be your user name.
+You should then be asked to enter your password. If that works, congratulations! You've got control of a remote SBC. What can you do? Try:  
+
+* whoami - The reply should be your username.
 * pwd - Where are you?  
 * ls -lh - What is in the folder and file attributes?  
 
