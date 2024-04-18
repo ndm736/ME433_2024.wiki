@@ -80,7 +80,7 @@ pip --version
 
 (why does this take so long?)  
 
-At some pint we will want to talk over the UART, using the pyserial library. Add it with  
+At some point we will want to talk over the UART, using the pyserial library. Add it with  
 
 sudo pip install pyserial  
 
@@ -133,6 +133,12 @@ python <filename.py>
 No mouse, nothing fancy! Maybe we can get access with VS Code later.  
 
 ### 10 - Shutdown when you are done
+
+After completing the demo video, safely shut down the OS using  
+
+sudo shutdown -h now  
+
+before removing power.  
 
 For this assignment, get your RPi Zero W to read a button and if it is pushed, turn on an LED, otherwise turn off the LED. Nothing to do in git for this one, make a short video demo and upload to Canvas for HW8.
 
