@@ -140,19 +140,19 @@ nano
 
 You can exit with  
 
-<control> x  
+control-x  
 
 You can save with  
 
-<control> o  
+control-o  
 
 You can open a file with  
 
-nano <filename.py>  
+nano filename.py  
 
 You can run your file with  
 
-python <filename.py>  
+python filename.py  
 
 No mouse, nothing fancy! Maybe we can get access with VS Code later.  
 
