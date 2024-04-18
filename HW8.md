@@ -35,7 +35,31 @@ Some other notes before getting started:
 
 ### 1 - Install an OS on the microSD card
 
-Download and install the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to put the OS onto the SD card using your computer.  
+Download and install the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to put the OS onto the SD card using your computer. Run the program.  
+
+For Raspberry Pi Device, select RASPBERRY PI ZERO.  
+
+For Operating System, from Raspberry Pi OS (other) select Raspberry Pi OS (Legacy, 32-bit) Lite.  
+
+For Storage, select the microSD card (~30 ish GB).  
+
+Select NEXT, the EDIT SETTINGS.  
+
+In the GENERAL tab:  
+
+Check the box for Set hostname, make it something you will recognize.  
+
+Check the box for Set username and password, set them and remember them!  
+
+Check the box for Configure wireless LAN. For SSID, enter the name of the wifi network you will join. In the lab, I have setup a network called me433 with the password advancedmechatronics (don't tell NUIT). If you are going to do this at home, use your home network. eduroam and device.northwestern won't work.  
+
+Check the box for Set local settings.
+
+In the SERVICES tab:  
+
+Check the box for Enable SSH and Use password authentification.  
+
+Click SAVE, and YES, and YES. The program will install the OS on the microSD card, it take a few minutes.  
 
 ### 2 - Boot the OS (twice)
 
@@ -55,9 +79,9 @@ ssh <username>@raspberrypi.local
 
 and entering your password. If that works, congratulations! You've got control of a remote SBC. What can you do? Try:  
 
-* whoami. The reply should be your user name.
-* pwd. Where are you?  
-* ls. What is in the folder?  
+* whoami - The reply should be your user name.
+* pwd - Where are you?  
+* ls -lh - What is in the folder and file attributes?  
 
 ### 5 - Update
 
