@@ -39,6 +39,20 @@ Open the USB to UART port with a baud of 115200. Enter an integer and press retu
 
 Remove the USB to UART chip and connect the Zero TXD to the Pico RX and the Zero RXD to the Pico TX. Program the Pico to read from USB using scanf() to get an integer. Echo it back to the computer with printf(). Send it out over UART using UART_puts(). Add code to the on_uart_rx() function so that when a newline is received, printf() the previous characters that were collected as an integer.
 
+### References
 
+This took me a long time! Hopefully I captured all the steps.  
+
+References for next year (this is just for Nick to remember, you don't need to read these)  
+
+[1](https://data.engrie.be/RaspberryPi/Raspberry_Pi_-_Part_10_-_Activating_Serial.pdf)
+
+[2](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)
+
+[3](https://redxef.at/knowledge_base/rpi0w/)
+
+[4](https://www.raspberrypi.com/documentation/computers/configuration.html#enabling-early-console-for-linux)
+
+[5](https://www.electronicwings.com/raspberry-pi/raspberry-pi-uart-communication-using-python-and-c)
 
 
