@@ -56,17 +56,17 @@ _(Subject to change)_
     - **Due:**
         * [HW9 - Pico to Zero](https://github.com/ndm736/ME433_2024/wiki/HW9) 
     - **Assignment:**
-        * [HW10 - KiCAD SCH](https://github.com/ndm736/ME433_2024/wiki/HW10) 
+        * [HW10 - KiCad SCH](https://github.com/ndm736/ME433_2024/wiki/HW10) 
 
 10. **Tuesday 4/30/2024**
     - **Due:**
-        * [HW10 - KiCAD SCH](https://github.com/ndm736/ME433_2024/wiki/HW10) 
+        * [HW10 - KiCad SCH](https://github.com/ndm736/ME433_2024/wiki/HW10) 
     - **Assignment:**
-        * [HW11 - KiCAD PCB](https://github.com/ndm736/ME433_2024/wiki/HW11) 
+        * [HW11 - KiCad PCB](https://github.com/ndm736/ME433_2024/wiki/HW11) 
 
 11. **Thursday 5/2/2024**   
     - **Due:**
-        * [HW11 - KiCAD PCB](https://github.com/ndm736/ME433_2024/wiki/HW11) 
+        * [HW11 - KiCad PCB](https://github.com/ndm736/ME433_2024/wiki/HW11) 
     - **Assignment:**
         * [HW12 - IMU Mouse](https://github.com/ndm736/ME433_2024/wiki/HW12) 
 
