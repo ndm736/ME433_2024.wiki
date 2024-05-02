@@ -56,63 +56,63 @@ _(Subject to change)_
     - **Due:**
         * [HW9 - Pico to Zero](https://github.com/ndm736/ME433_2024/wiki/HW9) 
     - **Assignment:**
-        * [HW10 - KiCad SCH](https://github.com/ndm736/ME433_2024/wiki/HW10) 
+        * [HW10 - KiCad SCH and PCB](https://github.com/ndm736/ME433_2024/wiki/HW10) 
 
 10. **Tuesday 4/30/2024**
     - **Due:**
-        * [HW10 - KiCad SCH](https://github.com/ndm736/ME433_2024/wiki/HW10) 
+        * nothing! 
     - **Assignment:**
-        * [HW11 - KiCad PCB](https://github.com/ndm736/ME433_2024/wiki/HW11) 
+        * [HW10 - KiCad SCH and PCB](https://github.com/ndm736/ME433_2024/wiki/HW10) 
 
 11. **Thursday 5/2/2024**   
     - **Due:**
-        * [HW11 - KiCad PCB](https://github.com/ndm736/ME433_2024/wiki/HW11) 
+        * nothing! 
     - **Assignment:**
-        * [HW12 - IMU Mouse](https://github.com/ndm736/ME433_2024/wiki/HW12) 
+        * [HW11 - IMU Mouse](https://github.com/ndm736/ME433_2024/wiki/HW11) 
 
 12. **Tuesday 5/7/2024**
     - **Due:**
-        * [HW12 - IMU Mouse](https://github.com/ndm736/ME433_2024/wiki/HW12) 
+        * [HW11 - IMU Mouse](https://github.com/ndm736/ME433_2024/wiki/HW11) 
     - **Assignment:**
-        * [HW13 - DSP](https://github.com/ndm736/ME433_2024/wiki/HW13) 
+        * [HW12 - DSP](https://github.com/ndm736/ME433_2024/wiki/HW12) 
 
 13. **Thursday 5/9/2024** 
     - **Due:**
-        * [HW13 - DSP](https://github.com/ndm736/ME433_2024/wiki/HW13) 
+        * [HW12 - DSP](https://github.com/ndm736/ME433_2024/wiki/HW12) 
     - **Assignment:**
-        * [HW14 - RC Servo](https://github.com/ndm736/ME433_2024/wiki/HW14) 
+        * [HW13 - RC Servo](https://github.com/ndm736/ME433_2024/wiki/HW13) 
 
 14. **Tuesday 5/14/2024** 
     - **Due:**
-        * [HW14 - RC Servo](https://github.com/ndm736/ME433_2024/wiki/HW14) 
+        * [HW13 - RC Servo](https://github.com/ndm736/ME433_2024/wiki/HW13) 
     - **Assignment:**
-        * [HW15 - Zero Camera](https://github.com/ndm736/ME433_2024/wiki/HW15) 
+        * [HW14 - Zero Camera](https://github.com/ndm736/ME433_2024/wiki/HW14) 
 
 15. **Thursday 5/16/2024** 
     - **Due:**
-        * [HW15 - Zero Camera](https://github.com/ndm736/ME433_2024/wiki/HW15) 
+        * [HW14 - Zero Camera](https://github.com/ndm736/ME433_2024/wiki/HW14) 
     - **Assignment:**
-        * [HW16 - Robot CAD](https://github.com/ndm736/ME433_2024/wiki/HW16) 
+        * [HW15 - Robot CAD](https://github.com/ndm736/ME433_2024/wiki/HW15) 
 
 16. **Tuesday 5/21/2024** 
     - **Due:**
-        * [HW16 - Robot CAD](https://github.com/ndm736/ME433_2024/wiki/HW16) 
+        * [HW15 - Robot CAD](https://github.com/ndm736/ME433_2024/wiki/HW15) 
     - **Assignment:**
-        * [HW17 - Motor Control](https://github.com/ndm736/ME433_2024/wiki/HW17) 
+        * [HW16 - Motor Control](https://github.com/ndm736/ME433_2024/wiki/HW16) 
 
 17. **Thursday 5/23/2024** 
     - **Due:**
-        * [HW17 - Motor Control](https://github.com/ndm736/ME433_2024/wiki/HW17) 
+        * [HW16 - Motor Control](https://github.com/ndm736/ME433_2024/wiki/HW16) 
     - **Assignment:**
-        * [HW18 - Tech Cup](https://github.com/ndm736/ME433_2024/wiki/HW18) 
+        * [HW17 - Tech Cup](https://github.com/ndm736/ME433_2024/wiki/HW17) 
 
 18. **Tuesday 5/28/2024**
     - **Assignment:**
-        * [HW18 - Tech Cup](https://github.com/ndm736/ME433_2024/wiki/HW18) 
+        * [HW17 - Tech Cup](https://github.com/ndm736/ME433_2024/wiki/HW17) 
 
 19. **Thursday 5/30/2024** 
     - **Due:**
-        * [HW18 - Tech Cup](https://github.com/ndm736/ME433_2024/wiki/HW18)
+        * [HW17 - Tech Cup](https://github.com/ndm736/ME433_2024/wiki/HW17)
         * **All assignments due by 5pm**
 
 
