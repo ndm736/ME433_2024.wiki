@@ -74,23 +74,23 @@ _(Subject to change)_
     - **Due:**
         * [HW11 - Zero Camera](https://github.com/ndm736/ME433_2024/wiki/HW11) 
     - **Assignment:**
-        * [HW12 - IMU Mouse](https://github.com/ndm736/ME433_2024/wiki/HW12) 
+        * [HW12 - RC Servo](https://github.com/ndm736/ME433_2024/wiki/HW12) 
 
 13. **Thursday 5/9/2024** 
     - **Due:**
-        * [HW12 - IMU Mouse](https://github.com/ndm736/ME433_2024/wiki/HW12) 
+        * [HW12 - RC Servo](https://github.com/ndm736/ME433_2024/wiki/HW12) 
     - **Assignment:**
-        * [HW13 - DSP](https://github.com/ndm736/ME433_2024/wiki/HW13) 
+        * [HW13 - IMU Mouse](https://github.com/ndm736/ME433_2024/wiki/HW13) 
 
 14. **Tuesday 5/14/2024** 
     - **Due:**
-        * [HW13 - DSP](https://github.com/ndm736/ME433_2024/wiki/HW13) 
+        * [HW13 - IMU Mouse](https://github.com/ndm736/ME433_2024/wiki/HW13) 
     - **Assignment:**
-        * [HW14 - RC Servo](https://github.com/ndm736/ME433_2024/wiki/HW14) 
+        * [HW14 - DSP](https://github.com/ndm736/ME433_2024/wiki/HW14) 
 
 15. **Thursday 5/16/2024** 
     - **Due:**
-        * [HW14 - RC Servo](https://github.com/ndm736/ME433_2024/wiki/HW14) 
+        * [HW14 - DSP](https://github.com/ndm736/ME433_2024/wiki/HW14) 
     - **Assignment:**
         * [HW15 - Robot CAD](https://github.com/ndm736/ME433_2024/wiki/HW15) 
 
