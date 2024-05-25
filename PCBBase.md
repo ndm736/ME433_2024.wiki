@@ -1,8 +1,8 @@
 
-Here is the voltage regulator on the PCB I designed:  
+The bottom left of the PBC I designed as the base of the robot contains the voltage regulator to generate 5V from the battery pack:  
 ![](https://github.com/ndm736/ME433_2024/blob/main/images/pcb_motherboard.png)
 
-And the relevant portion of the circuit diagram:  
+Here is the relevant portion of the circuit diagram:  
 
 But I missed a wire:
 
