@@ -107,6 +107,7 @@ _(Subject to change)_
         * [HW17 - Tech Cup](https://github.com/ndm736/ME433_2024/wiki/HW17) 
 
 18. **Tuesday 5/28/2024**
+    - [PCB Base](https://github.com/ndm736/ME433_2024/wiki/PCBBase)  
     - **Assignment:**
         * [HW17 - Tech Cup](https://github.com/ndm736/ME433_2024/wiki/HW17) 
 
