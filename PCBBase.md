@@ -16,7 +16,7 @@ The voltage regulator is a surface mount part. You can use surface mount:
 
 Or through hole components:  
 
-https://github.com/ndm736/ME433_2024/blob/main/images/thru_regulator.jpg
+![](https://github.com/ndm736/ME433_2024/blob/main/images/thru_regulator.jpg)
 
 To fix my missing wire, add your own wires to complete the connection, and give yourself a few extra 5V holes:  
 
